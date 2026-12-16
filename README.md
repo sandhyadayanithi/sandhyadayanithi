@@ -44,35 +44,6 @@ const sandhya = {
 };
 ```
 
----
-
-## ⚡ Tech Stack
-
-## Languages
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,c" />
-</p>
-
-## Frontend
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" />
-</p>
-
-## Backend
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring" />
-</p>
-
-## Database
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase" />
-</p>
-
-## Tools
-<p>
-<img src="https://skillicons.dev/icons?i=git,docker,figma,vscode" />
-</p>
-
 ## 📈 GitHub
 
 <p align="center">
